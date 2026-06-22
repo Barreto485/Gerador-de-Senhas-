@@ -90,8 +90,10 @@ body{
     justify-content: center;
 }
 
-.parametro-senha__botao{
-
+.parametro-senha_ botao{
+background-color: var(--fundo-texto);
+color: var(--branco);
+border: 2px solid var(--borda);
 }
 .parametro-senha__texto{
 
